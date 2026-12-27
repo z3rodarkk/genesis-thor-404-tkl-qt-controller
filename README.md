@@ -111,9 +111,11 @@ thor-404-controller --test-framing                # Verify packet framing
 	- Disassemble the keyboard
 	- Find this part, and touch them with tweezers / copper wire at the same moment you connect the keyboard via USB cable to the PC (**HOLD IT FOR 3-5 SECONDS**)
 		- (https://www.sonix.com.tw/webapi/fl219873/SN32F248B_V2.4_EN.pdf) PAGE 16 
-			- Do this, to force keyboard go into a bootloader mode (DOT SHOULD MATCH POSITION)
-			 ![[Pasted image 20261227180023.png|521]]
-			![[1796934836596.png|629]]
+			- Do this, to force keyboard go into a bootloader mode (DOT SHOULD MATCH POSITION / ROTATION)
+				<img width="766" height="718" alt="image" src="https://github.com/user-attachments/assets/6a490565-0807-426c-8448-4577b4d86bd5"/>
+				<img width="2364" height="2364" alt="1796934836596" src="https://github.com/user-attachments/assets/89ce47ca-c3bd-4c7e-bb5b-23430fa52864" />
+
+
 		
 	- If successed, you will see some "bootloader" device connected, otherwire disconnect and make sure you're connecting pin 4 and GND right before USB cable 
  
